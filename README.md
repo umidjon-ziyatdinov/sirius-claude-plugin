@@ -1,3 +1,5 @@
+<img src="assets/icon.png" width="72" alt="SIRIUS" />
+
 # SIRIUS for Claude
 
 Plan a RAG chatbot or AI agent project inside Claude and get a price range from
