@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "sirius": { "type": "http", "url": "https://syrius.pages.dev/mcp" }
+  }
+}

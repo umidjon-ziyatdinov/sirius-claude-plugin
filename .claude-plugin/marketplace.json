@@ -1,0 +1,15 @@
+{
+  "name": "sirius",
+  "description": "SIRIUS AI development: scope RAG chatbot and AI agent projects with prices and case studies.",
+  "owner": {
+    "name": "SIRIUS (Umidjon)",
+    "email": "uziyatdinov@gmail.com"
+  },
+  "plugins": [
+    {
+      "name": "sirius",
+      "source": "./",
+      "description": "Scope a RAG or AI agent project and get a price range from SIRIUS."
+    }
+  ]
+}

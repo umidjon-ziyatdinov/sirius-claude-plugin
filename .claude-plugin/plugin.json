@@ -1,0 +1,9 @@
+{
+  "name": "sirius",
+  "version": "1.1.0",
+  "description": "Scope a RAG chatbot or AI agent project and get a price range from SIRIUS, a Korean AI development studio. Connects to the public SIRIUS MCP server (services, prices, case studies).",
+  "author": { "name": "SIRIUS (Umidjon)", "email": "uziyatdinov@gmail.com", "url": "https://syrius.pages.dev" },
+  "homepage": "https://syrius.pages.dev/en/",
+  "license": "MIT",
+  "keywords": ["rag", "ai-agent", "chatbot", "on-prem-llm", "korea", "freelance", "outsourcing"]
+}
